@@ -1,0 +1,2 @@
+# Dict-uyga-vazifalar
+masalalar
